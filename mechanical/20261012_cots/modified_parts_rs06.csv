@@ -1,0 +1,23 @@
+part,plugs,cuts,valid,vol0,vol1,notes
+H850A1_3L_1-1_1,14,27,True,38368.9,37391.6,['J0 output: 8xM3 PCD24.0 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD24.0']
+H850A1_4-2_1,6,1,True,15222.4,15222.7,[]
+H850A1_3R_1-1_1,14,27,True,38372.4,37321.0,['J1 output: 8xM3 PCD24.0 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD24.0']
+H850A1_4-5_1,6,1,True,15348.7,15348.9,[]
+H850A1_4-1_1,6,15,True,39617.5,39735.3,['J2 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5']
+H850A1_3L_2-1_1,9,15,True,27460.1,27272.6,"['J3 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5', 'J8 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5']"
+H850A1_3L_3-1_1,12,18,True,23961.5,23504.7,['J4 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5']
+H850A1_3L_2-2_1,2,4,True,1271.4,1177.0,[]
+H850A1_2L-1_1,20,27,True,85577.2,84999.3,['J5 output: 8xM3 PCD24.0 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD24.0']
+H850A1_2L-2_1,12,15,True,3875.7,3585.7,"['J11 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5', 'J12 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5', 'J6 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5', 'J7 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5']"
+H850A1_3R_3-1_1,12,18,True,23960.7,23500.5,['J9 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3xØ3.0 dowel PCD24.5']
+H850A1_2R-1_1,20,27,True,85431.0,84979.6,['J10 output: 8xM3 PCD24.0 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD24.0']
+H850A1_6L_1-1_1,7,32,True,25588.6,23959.3,['J13 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']
+_L0007_1,4,17,True,11688.9,10661.3,[]
+H850A1_6L_2-1_1,6,15,True,6838.2,6059.3,"['J14 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0', 'J18 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']"
+H850A1_6L_3-1_1,7,32,True,11247.9,10551.3,['J15 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']
+H850A1_6L_2-3_1,2,5,True,1291.3,1155.1,[]
+FOREARM_OUTSIDE_L_1,3,15,True,33352.9,32292.9,['J16 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']
+H850A1_6L_1-10_1,7,32,True,25586.0,23956.9,['J17 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']
+_R0003_1,4,17,True,11691.3,10663.8,[]
+H850A1_6L_3-1_12,7,32,True,11247.9,9417.2,"['J19 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0', 'sequential boolean fallback, 3 tool(s) skipped']"
+FOREARM_OUTSIDE_R_1,3,15,True,33358.1,32268.2,['J20 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3xØ4.0 dowel PCD19.0']

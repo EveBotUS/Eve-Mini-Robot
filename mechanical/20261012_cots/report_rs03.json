@@ -1,0 +1,3200 @@
+{
+ "variant": "rs03",
+ "mapping": {
+  "10NM": "RS05",
+  "25NM": "RS00",
+  "55NM": "RS03"
+ },
+ "joints": [
+  {
+   "idx": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_HIP_ASM",
+   "P_o": -51.1,
+   "P_h": -50.85,
+   "phi_h": 315.0,
+   "phi_o": 37.5,
+   "rs_depth_delta": -1.4,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     -0.5735764363510739,
+     -0.8191520442889723,
+     1.4817423711203254e-13,
+     -2.6186925497358356e-12
+    ],
+    [
+     5.972999872476684e-14,
+     -2.2271073873982942e-13,
+     -1.0,
+     58.449999999994986
+    ],
+    [
+     0.8191520442889723,
+     -0.5735764363510739,
+     1.766695824242769e-13,
+     4.772193952184941e-13
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    4.953010966689054e-12,
+    7.349999999994807,
+    9.505035057099075e-12
+   ],
+   "n_in": [
+    1.4817423711203254e-13,
+    -1.0,
+    1.766695824242769e-13
+   ]
+  },
+  {
+   "idx": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_HIP_ASM",
+   "P_o": -51.1,
+   "P_h": -50.85,
+   "phi_h": 15.0,
+   "phi_o": 52.5,
+   "rs_depth_delta": -1.4,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 26.25,
+     "asm": "000_HIP_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X10_GB70_1_1",
+     "thread": "M3",
+     "r": 12.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     -0.5735764363509881,
+     0.8191520442890324,
+     3.425971981182942e-14,
+     -1.913936371480007e-12
+    ],
+    [
+     5.972999872483314e-14,
+     1.1523600327990915e-26,
+     1.0,
+     -58.450000000003584
+    ],
+    [
+     0.8191520442890323,
+     0.5735764363509881,
+     -4.892795056083498e-14,
+     2.8868978403939937e-13
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -1.632646890955173e-13,
+    -7.3500000000034085,
+    -2.2115284896192766e-12
+   ],
+   "n_in": [
+    3.425971981182942e-14,
+    1.0,
+    -4.892795056083498e-14
+   ]
+  },
+  {
+   "idx": 2,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_HIP_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 0.0,
+   "phi_o": 72.5,
+   "rs_depth_delta": 1.3,
+   "rear": [],
+   "M_rs": [
+    [
+     0.8660254038322315,
+     -0.49999999991722044,
+     0.0,
+     -22.000000002499654
+    ],
+    [
+     0.49999999991722044,
+     0.8660254038322315,
+     0.0,
+     -1.1681740450778769e-10
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     45.27046728971984
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -22.000000002499654,
+    -1.1681740450778769e-10,
+    78.17046728972001
+   ],
+   "n_in": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "idx": 3,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 30.0,
+   "phi_o": 12.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.01,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.01,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.01,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.01,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     3.1408236231903426e-13,
+     -3.1408236231089044e-13,
+     -1.0,
+     9.479532710264827
+    ],
+    [
+     -0.7071067811955897,
+     0.7071067811775055,
+     -4.44179536488e-13,
+     57.79999999987641
+    ],
+    [
+     0.7071067811775055,
+     0.7071067811955898,
+     7.86166548841724e-26,
+     -64.99999999961393
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -23.420467289735342,
+    57.7999999998618,
+    -64.99999999961393
+   ],
+   "n_in": [
+    -1.0,
+    -4.44179536488e-13,
+    7.86166548841724e-26
+   ]
+  },
+  {
+   "idx": 4,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 30.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.9659258262857036,
+     0.25881904511507825,
+     0.0,
+     1.0297115646952452e-10
+    ],
+    [
+     -0.25881904511507825,
+     0.9659258262857036,
+     1.769929688922e-13,
+     57.80000000035287
+    ],
+    [
+     4.5809151200761955e-14,
+     -1.7096207972395812e-13,
+     1.0,
+     -150.2295327102745
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    1.0297115646952452e-10,
+    57.80000000035869,
+    -117.32953271027434
+   ],
+   "n_in": [
+    -0.0,
+    1.769929688922e-13,
+    1.0
+   ]
+  },
+  {
+   "idx": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "P_o": -51.1,
+   "P_h": -50.85,
+   "phi_h": 15.0,
+   "phi_o": 277.5,
+   "rs_depth_delta": -1.4,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.8660254037843351,
+     0.5000000000001793,
+     4.44179536488e-13,
+     -12.000000000022355
+    ],
+    [
+     2.961742779936273e-13,
+     3.7537017559593546e-13,
+     -1.0,
+     72.999999999955
+    ],
+    [
+     -0.5000000000001793,
+     0.8660254037843351,
+     1.769929688922e-13,
+     -222.2499999999929
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -11.999999999999657,
+    21.89999999995481,
+    -222.24999999998386
+   ],
+   "n_in": [
+    4.44179536488e-13,
+    -1.0,
+    1.769929688922e-13
+   ]
+  },
+  {
+   "idx": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 30.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     2.2208976824421307e-13,
+     -3.846707624396821e-13,
+     -1.0,
+     -0.7704672897439693
+    ],
+    [
+     -0.5000000000003263,
+     0.8660254037842504,
+     -4.44179536488e-13,
+     59.55000000030421
+    ],
+    [
+     0.8660254037842504,
+     0.5000000000003263,
+     7.86166548841724e-26,
+     -288.2500000001826
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -33.67046728974414,
+    59.55000000028959,
+    -288.2500000001826
+   ],
+   "n_in": [
+    -1.0,
+    -4.44179536488e-13,
+    7.86166548841724e-26
+   ]
+  },
+  {
+   "idx": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 270.0,
+   "phi_o": 12.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     2.220897682442131e-13,
+     -3.846707624396821e-13,
+     -1.0,
+     -0.7704672897439702
+    ],
+    [
+     -0.5000000000003263,
+     0.8660254037842504,
+     -4.44179536488e-13,
+     59.55000000030421
+    ],
+    [
+     0.8660254037842504,
+     0.5000000000003263,
+     7.86166548841724e-26,
+     -288.2500000001826
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -33.67046728974413,
+    59.54999999956981,
+    -348.24999999979406
+   ],
+   "n_in": [
+    -1.0,
+    -4.44179536488e-13,
+    7.86166548841724e-26
+   ]
+  },
+  {
+   "idx": 8,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 270.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.01,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.02,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.0,
+     0.0,
+     -1.0,
+     9.47953271028187
+    ],
+    [
+     -0.9659258262892166,
+     -0.25881904510196724,
+     0.0,
+     -57.80000000012227
+    ],
+    [
+     -0.25881904510196724,
+     0.9659258262892166,
+     0.0,
+     -64.99999999960903
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -23.4204672897183,
+    -57.80000000012227,
+    -64.99999999960903
+   ],
+   "n_in": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "idx": 9,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 30.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.9659258262855887,
+     0.2588190451155073,
+     0.0,
+     1.2002932315743858e-10
+    ],
+    [
+     -0.2588190451155073,
+     0.9659258262855887,
+     0.0,
+     -57.79999999962647
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     -150.22953270738955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    1.2002981940614734e-10,
+    -57.79999999962652,
+    -117.32953270738933
+   ],
+   "n_in": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "idx": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "P_o": -51.1,
+   "P_h": -50.85,
+   "phi_h": 315.0,
+   "phi_o": 52.5,
+   "rs_depth_delta": -1.4,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.0,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     -1.3533904558911259e-14,
+     -1.0,
+     2.2504220709161546e-13,
+     -12.000000000005505
+    ],
+    [
+     -6.022959908586917e-14,
+     2.250422070916163e-13,
+     1.0,
+     -73.0000000000014
+    ],
+    [
+     -1.0,
+     1.3592116109130306e-14,
+     -6.022959908587224e-14,
+     -222.2499999971137
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -11.999999999994005,
+    -21.900000000001228,
+    -222.24999999711676
+   ],
+   "n_in": [
+    2.2504220709161546e-13,
+    1.0,
+    -6.022959908587224e-14
+   ]
+  },
+  {
+   "idx": 11,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 30.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 21.95,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.05,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -0.7704672897197185
+    ],
+    [
+     -1.3038507275264998e-11,
+     1.0,
+     0.0,
+     -58.54999999982599
+    ],
+    [
+     1.0,
+     1.303851246051703e-11,
+     0.0,
+     -288.24999999673634
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -33.67046728971989,
+    -58.54999999982599,
+    -288.24999999673634
+   ],
+   "n_in": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "idx": 12,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "P_o": -38.9,
+   "P_h": -38.65,
+   "phi_h": 270.0,
+   "phi_o": 47.5,
+   "rs_depth_delta": 1.3,
+   "rear": [
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 21.95,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X8_GB70_3_1",
+     "thread": "M3",
+     "r": 22.05,
+     "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -0.7704672897197185
+    ],
+    [
+     -1.3038507275264998e-11,
+     1.0,
+     0.0,
+     -58.54999999982599
+    ],
+    [
+     1.0,
+     1.303851246051703e-11,
+     0.0,
+     -288.24999999673634
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -33.67046728971989,
+    -58.549999999828714,
+    -348.2499999967333
+   ],
+   "n_in": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "idx": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 135.0,
+   "phi_o": 210.0,
+   "rs_depth_delta": 0.6,
+   "rear": [],
+   "M_rs": [
+    [
+     -0.9847972588198449,
+     -0.17370768267672917,
+     0.0,
+     -30.451325546820872
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     34.60000000004001
+    ],
+    [
+     -0.17370768267672912,
+     0.9847972588198449,
+     0.0,
+     235.04623908992372
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.451325546820872,
+    73.65000000004001,
+    235.04623908992372
+   ],
+   "n_in": [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  },
+  {
+   "idx": 14,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 225.0,
+   "phi_o": 90.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M3X80001_1",
+     "thread": "M3",
+     "r": 23.58,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X80001_1",
+     "thread": "M3",
+     "r": 23.58,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 25.5,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 25.5,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X6_GB70_1_1",
+     "thread": "M2.5",
+     "r": 19.14,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X6_GB70_1_1",
+     "thread": "M2.5",
+     "r": 19.14,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     1.0492395359742907e-05,
+     -5.9505331049565785e-05,
+     0.9999999981745127,
+     -40.101325529194035
+    ],
+    [
+     0.9848077530130138,
+     0.17364817766236068,
+     0.0,
+     109.35000000003568
+    ],
+    [
+     -0.1736481773453682,
+     0.9848077512152599,
+     6.0423296696750766e-05,
+     235.04565600508553
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -1.0513256004793212,
+    109.35000000003568,
+    235.04801553482153
+   ],
+   "n_in": [
+    -0.9999999981745127,
+    0.0,
+    -6.0423296696750766e-05
+   ]
+  },
+  {
+   "idx": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 135.0,
+   "phi_o": 210.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     -0.9848077512145346,
+     -0.17364817734948101,
+     6.0423296696750766e-05,
+     -30.398464503797992
+    ],
+    [
+     -0.17364817766647347,
+     0.9848077530122886,
+     0.0,
+     109.35000000003123
+    ],
+    [
+     -5.950533104952196e-05,
+     -1.0492395359991421e-05,
+     -0.9999999981745127,
+     187.69624219750156
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.396104974061984,
+    109.35000000003123,
+    148.64624226878686
+   ],
+   "n_in": [
+    -6.0423296696750766e-05,
+    -0.0,
+    0.9999999981745127
+   ]
+  },
+  {
+   "idx": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 225.0,
+   "phi_o": 210.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.17370768267607037,
+     -0.9847972588199613,
+     0.0,
+     -30.39365178822107
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     101.60000000002998
+    ],
+    [
+     -0.9847972588199613,
+     -0.17370768267607034,
+     0.0,
+     108.04624234290534
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.39365178822107,
+    140.65000000002996,
+    108.04624234290534
+   ],
+   "n_in": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "idx": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 0.0,
+   "phi_o": 210.0,
+   "rs_depth_delta": 0.6,
+   "rear": [],
+   "M_rs": [
+    [
+     -0.5735696161694323,
+     -0.8191568197892575,
+     0.0,
+     -30.452711053604194
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -34.59999999995
+    ],
+    [
+     0.8191568197892575,
+     -0.5735696161694323,
+     0.0,
+     235.04762452452945
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.452711053604194,
+    -73.64999999994998,
+    235.04762452452945
+   ],
+   "n_in": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "idx": 18,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 0.0,
+   "phi_o": 90.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M3X80001_1",
+     "thread": "M3",
+     "r": 23.58,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X80001_1",
+     "thread": "M3",
+     "r": 23.58,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 25.5,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M3X6_GB70_1_1",
+     "thread": "M3",
+     "r": 25.5,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X6_GB70_1_1",
+     "thread": "M2.5",
+     "r": 19.14,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X6_GB70_1_1",
+     "thread": "M2.5",
+     "r": 19.14,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     -6.820159759731893e-06,
+     4.775527275515555e-06,
+     0.99999999996534,
+     -40.10271105327401
+    ],
+    [
+     0.5735764363475613,
+     0.819152044291432,
+     0.0,
+     -109.34999999999155
+    ],
+    [
+     -0.81915204426304,
+     0.5735764363276811,
+     -8.325877725949331e-06,
+     235.04770486925185
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -1.05271105462749,
+    -109.34999999999155,
+    235.04737974372665
+   ],
+   "n_in": [
+    -0.99999999996534,
+    0.0,
+    8.325877725949331e-06
+   ]
+  },
+  {
+   "idx": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 270.0,
+   "phi_o": 90.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    },
+    {
+     "prod": "M2_5X12GB70_1_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.9848077529781499,
+     0.17364817766048404,
+     -8.325877725949335e-06,
+     -30.403105283911383
+    ],
+    [
+     0.17364817766650278,
+     -0.9848077530122834,
+     1.939856888976781e-11,
+     -109.35000000057255
+    ],
+    [
+     -8.199385566621054e-06,
+     -1.445792598446267e-06,
+     -0.99999999996534,
+     187.69762410988386
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.403430409441693,
+    -109.34999999996448,
+    148.64762411123746
+   ],
+   "n_in": [
+    8.325877725949331e-06,
+    -6.088751305502115e-13,
+    0.99999999996534
+   ]
+  },
+  {
+   "idx": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "P_o": 8.55,
+   "P_h": 8.85,
+   "phi_h": 135.0,
+   "phi_o": 210.0,
+   "rs_depth_delta": 0.6,
+   "rear": [
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM"
+    },
+    {
+     "prod": "M2_5X12_GB70_2_1",
+     "thread": "M2.5",
+     "r": 21.25,
+     "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM"
+    }
+   ],
+   "M_rs": [
+    [
+     0.17367145421768515,
+     -0.9848036484446606,
+     2.422440682652e-13,
+     -30.402711054373817
+    ],
+    [
+     -5.575515704018305e-13,
+     -3.4430707160128243e-13,
+     -1.0,
+     -101.59999999993443
+    ],
+    [
+     0.9848036484446605,
+     0.17367145421768512,
+     -6.088751305502e-13,
+     108.04743511076579
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis_o": [
+    -30.402711054364357,
+    -140.6499999999344,
+    108.04743511074201
+   ],
+   "n_in": [
+    -2.422440682652e-13,
+    1.0,
+    6.088751305502e-13
+   ]
+  }
+ ],
+ "eco": [
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_HIP_ASM",
+   "link_part": "H850A1_3L_1-1_1",
+   "bracket_part": "H850A1_4-2_1",
+   "old_link": "8xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4",
+   "new_brk": "8xM4 PCD98.0",
+   "flags": [
+    "bracket H850A1_4-2_1: only 0/8 RS flange holes land in material (flange PCD98.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 2.25,
+   "spigot_bore": "\u00d870.2 x 0.40 deep"
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_HIP_ASM",
+   "link_part": "H850A1_3R_1-1_1",
+   "bracket_part": "H850A1_4-5_1",
+   "old_link": "8xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4",
+   "new_brk": "8xM4 PCD98.0",
+   "flags": [
+    "bracket H850A1_4-5_1: only 0/8 RS flange holes land in material (flange PCD98.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 2.25,
+   "spigot_bore": "\u00d870.2 x 0.40 deep"
+  },
+  {
+   "joint": 2,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_HIP_ASM",
+   "link_part": "H850A1_4-1_1",
+   "bracket_part": null,
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "0x? PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": []
+  },
+  {
+   "joint": 3,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "link_part": "H850A1_3L_2-1_1",
+   "bracket_part": "H850A1_3L_1-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 4,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "link_part": "H850A1_3L_3-1_1",
+   "bracket_part": "H850A1_3L_2-2_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "5xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [
+    "bracket H850A1_3L_2-2_1: only 2/6 RS flange holes land in material (flange PCD50.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 0.75
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "link_part": "H850A1_2L-1_1",
+   "bracket_part": "H850A1_3L_3-1_1",
+   "old_link": "8xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4",
+   "new_brk": "8xM4 PCD98.0",
+   "flags": [
+    "bracket H850A1_3L_3-1_1: only 1/8 RS flange holes land in material (flange PCD98.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 2.25,
+   "spigot_bore": "\u00d870.2 x 0.40 deep"
+  },
+  {
+   "joint": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "link_part": "H850A1_2L-2_1",
+   "bracket_part": "H850A1_2L-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "link_part": "H850A1_2L-2_1",
+   "bracket_part": "H850A1_2L-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 8,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "link_part": "H850A1_3L_2-1_1",
+   "bracket_part": "H850A1_3R_1-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 9,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "link_part": "H850A1_3R_3-1_1",
+   "bracket_part": "H850A1_3L_2-2_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "5xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [
+    "bracket H850A1_3L_2-2_1: only 2/6 RS flange holes land in material (flange PCD50.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 0.75
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "link_part": "H850A1_2R-1_1",
+   "bracket_part": "H850A1_3R_3-1_1",
+   "old_link": "8xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4",
+   "new_brk": "8xM4 PCD98.0",
+   "flags": [
+    "bracket H850A1_3R_3-1_1: only 1/8 RS flange holes land in material (flange PCD98.0 vs bracket) -> bracket redesign"
+   ],
+   "shim": 2.25,
+   "spigot_bore": "\u00d870.2 x 0.40 deep"
+  },
+  {
+   "joint": 11,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "link_part": "H850A1_2L-2_1",
+   "bracket_part": "H850A1_2R-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 12,
+   "cls": "25NM",
+   "model": "RS00",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "link_part": "H850A1_2L-2_1",
+   "bracket_part": "H850A1_2R-1_1",
+   "old_link": "6xM3 PCD24.0",
+   "old_brk": "6xM3 PCD52.5",
+   "new_link": "6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+   "new_brk": "6xM3 PCD50.0",
+   "flags": [],
+   "shim": 0.75
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "link_part": "H850A1_6L_1-1_1",
+   "bracket_part": "_L0007_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  },
+  {
+   "joint": 14,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "link_part": "H850A1_6L_2-1_1",
+   "bracket_part": "H850A1_6L_1-1_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "link_part": "H850A1_6L_3-1_1",
+   "bracket_part": "H850A1_6L_2-3_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "2xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [
+    "bracket H850A1_6L_2-3_1: only 2/8 RS flange holes land in material (flange PCD41.5 vs bracket) -> bracket redesign"
+   ],
+   "spotface": 0.35
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "link_part": "FOREARM_OUTSIDE_L_1",
+   "bracket_part": "H850A1_6L_3-1_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "link_part": "H850A1_6L_1-10_1",
+   "bracket_part": "_R0003_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  },
+  {
+   "joint": 18,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "link_part": "H850A1_6L_2-1_1",
+   "bracket_part": "H850A1_6L_1-10_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "link_part": "H850A1_6L_3-1_12",
+   "bracket_part": "H850A1_6L_2-3_1",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "2xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [
+    "bracket H850A1_6L_2-3_1: only 2/8 RS flange holes land in material (flange PCD41.5 vs bracket) -> bracket redesign"
+   ],
+   "spotface": 0.35
+  },
+  {
+   "joint": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "link_part": "FOREARM_OUTSIDE_R_1",
+   "bracket_part": "H850A1_6L_3-1_12",
+   "old_link": "3xM3 PCD18.6",
+   "old_brk": "4xM2.5 PCD42.5",
+   "new_link": "6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+   "new_brk": "8xM3 PCD41.5",
+   "flags": [],
+   "spotface": 0.35
+  }
+ ],
+ "mods": [
+  {
+   "part": "H850A1_3L_1-1_1",
+   "plugs": 14,
+   "cuts": 27,
+   "valid": true,
+   "vol0": 38368.9,
+   "vol1": 37182.8,
+   "notes": [
+    "J0 output: 8xM3 PCD24.0 -> 6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4"
+   ]
+  },
+  {
+   "part": "H850A1_4-2_1",
+   "plugs": 6,
+   "cuts": 1,
+   "valid": true,
+   "vol0": 15222.4,
+   "vol1": 14842.7,
+   "notes": []
+  },
+  {
+   "part": "H850A1_3R_1-1_1",
+   "plugs": 14,
+   "cuts": 27,
+   "valid": true,
+   "vol0": 38372.4,
+   "vol1": 37104.4,
+   "notes": [
+    "J1 output: 8xM3 PCD24.0 -> 6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4"
+   ]
+  },
+  {
+   "part": "H850A1_4-5_1",
+   "plugs": 6,
+   "cuts": 1,
+   "valid": true,
+   "vol0": 15348.7,
+   "vol1": 14969.0,
+   "notes": []
+  },
+  {
+   "part": "H850A1_4-1_1",
+   "plugs": 6,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 39617.5,
+   "vol1": 39735.3,
+   "notes": [
+    "J2 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5"
+   ]
+  },
+  {
+   "part": "H850A1_3L_2-1_1",
+   "plugs": 9,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 27460.1,
+   "vol1": 27272.6,
+   "notes": [
+    "J3 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+    "J8 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5"
+   ]
+  },
+  {
+   "part": "H850A1_3L_3-1_1",
+   "plugs": 12,
+   "cuts": 18,
+   "valid": true,
+   "vol0": 23961.5,
+   "vol1": 22918.5,
+   "notes": [
+    "J4 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5"
+   ]
+  },
+  {
+   "part": "H850A1_3L_2-2_1",
+   "plugs": 2,
+   "cuts": 4,
+   "valid": true,
+   "vol0": 1271.4,
+   "vol1": 1177.0,
+   "notes": []
+  },
+  {
+   "part": "H850A1_2L-1_1",
+   "plugs": 20,
+   "cuts": 27,
+   "valid": true,
+   "vol0": 85577.2,
+   "vol1": 85007.1,
+   "notes": [
+    "J5 output: 8xM3 PCD24.0 -> 6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4"
+   ]
+  },
+  {
+   "part": "H850A1_2L-2_1",
+   "plugs": 12,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 3875.7,
+   "vol1": 3585.7,
+   "notes": [
+    "J11 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+    "J12 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+    "J6 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5",
+    "J7 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5"
+   ]
+  },
+  {
+   "part": "H850A1_3R_3-1_1",
+   "plugs": 12,
+   "cuts": 18,
+   "valid": true,
+   "vol0": 23960.7,
+   "vol1": 22916.9,
+   "notes": [
+    "J9 output: 6xM3 PCD24.0 -> 6xM3 PCD27.0 + 3x\u00d83.0 dowel PCD24.5"
+   ]
+  },
+  {
+   "part": "H850A1_2R-1_1",
+   "plugs": 20,
+   "cuts": 27,
+   "valid": true,
+   "vol0": 85431.0,
+   "vol1": 84992.9,
+   "notes": [
+    "J10 output: 8xM3 PCD24.0 -> 6xM4 PCD30.4 + 3x\u00d84.0 dowel PCD30.4"
+   ]
+  },
+  {
+   "part": "H850A1_6L_1-1_1",
+   "plugs": 7,
+   "cuts": 32,
+   "valid": true,
+   "vol0": 25588.6,
+   "vol1": 23959.3,
+   "notes": [
+    "J13 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  },
+  {
+   "part": "_L0007_1",
+   "plugs": 4,
+   "cuts": 17,
+   "valid": true,
+   "vol0": 11688.9,
+   "vol1": 10661.3,
+   "notes": []
+  },
+  {
+   "part": "H850A1_6L_2-1_1",
+   "plugs": 6,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 6838.2,
+   "vol1": 6059.3,
+   "notes": [
+    "J14 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+    "J18 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  },
+  {
+   "part": "H850A1_6L_3-1_1",
+   "plugs": 7,
+   "cuts": 32,
+   "valid": true,
+   "vol0": 11247.9,
+   "vol1": 10551.3,
+   "notes": [
+    "J15 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  },
+  {
+   "part": "H850A1_6L_2-3_1",
+   "plugs": 2,
+   "cuts": 5,
+   "valid": true,
+   "vol0": 1291.3,
+   "vol1": 1155.1,
+   "notes": []
+  },
+  {
+   "part": "FOREARM_OUTSIDE_L_1",
+   "plugs": 3,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 33352.9,
+   "vol1": 32292.9,
+   "notes": [
+    "J16 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  },
+  {
+   "part": "H850A1_6L_1-10_1",
+   "plugs": 7,
+   "cuts": 32,
+   "valid": true,
+   "vol0": 25586.0,
+   "vol1": 23956.9,
+   "notes": [
+    "J17 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  },
+  {
+   "part": "_R0003_1",
+   "plugs": 4,
+   "cuts": 17,
+   "valid": true,
+   "vol0": 11691.3,
+   "vol1": 10663.8,
+   "notes": []
+  },
+  {
+   "part": "H850A1_6L_3-1_12",
+   "plugs": 7,
+   "cuts": 32,
+   "valid": true,
+   "vol0": 11247.9,
+   "vol1": 9417.2,
+   "notes": [
+    "J19 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0",
+    "sequential boolean fallback, 3 tool(s) skipped"
+   ]
+  },
+  {
+   "part": "FOREARM_OUTSIDE_R_1",
+   "plugs": 3,
+   "cuts": 15,
+   "valid": true,
+   "vol0": 33358.1,
+   "vol1": 32268.2,
+   "notes": [
+    "J20 output: 3xM3 PCD18.6 -> 6xM4 PCD24.0 + 3x\u00d84.0 dowel PCD19.0"
+   ]
+  }
+ ],
+ "shims": [
+  {
+   "joint": 0,
+   "t": 2.25,
+   "r_in": 23.6,
+   "r_out": 51.0
+  },
+  {
+   "joint": 1,
+   "t": 2.25,
+   "r_in": 23.6,
+   "r_out": 51.0
+  },
+  {
+   "joint": 3,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 4,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 5,
+   "t": 2.25,
+   "r_in": 23.6,
+   "r_out": 51.0
+  },
+  {
+   "joint": 6,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 7,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 8,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 9,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 10,
+   "t": 2.25,
+   "r_in": 23.6,
+   "r_out": 51.0
+  },
+  {
+   "joint": 11,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  },
+  {
+   "joint": 12,
+   "t": 0.75,
+   "r_in": 17.900000000000002,
+   "r_out": 28.6
+  }
+ ],
+ "clashes": [
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_4-1_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 17604.4,
+   "at_depth": 41.0,
+   "at_radius": 1.7
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_4-2_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 10876.0,
+   "at_depth": 12.6,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "IMU_SUPPORT_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 2333.6,
+   "at_depth": 46.3,
+   "at_radius": 33.4
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "SHELL-1-SOLID1_IMU_1",
+   "asm": "000_HIP_ASM / IMU_HI12XX-XXX-000_3D_MOLEX_ASM_ASM / HI12-000-3D_IMU_ASM_1_ASM",
+   "vol_mm3": 284.9,
+   "at_depth": 52.0,
+   "at_radius": 38.1
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_1-SOLID1_IMU00_1",
+   "asm": "000_HIP_ASM / IMU_HI12XX-XXX-000_3D_MOLEX_ASM_ASM / HI12-000-3D_IMU_ASM_1_ASM",
+   "vol_mm3": 83.7,
+   "at_depth": 52.3,
+   "at_radius": 38.5
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "YAODAI_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 105.9,
+   "at_depth": 32.8,
+   "at_radius": 50.5
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "KUANQIAN_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 5329.0,
+   "at_depth": 36.4,
+   "at_radius": 21.1
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "KUANHOU_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 4464.8,
+   "at_depth": 36.6,
+   "at_radius": 26.4
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_5-1_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 1523.7,
+   "at_depth": 40.8,
+   "at_radius": 45.0
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_3L_1-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "vol_mm3": 3.2,
+   "at_depth": 0.0,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0001_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "vol_mm3": 7012.8,
+   "at_depth": 13.0,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 0,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0002_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 105.4,
+   "at_depth": 15.9,
+   "at_radius": 47.0
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_4-1_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 17587.8,
+   "at_depth": 40.7,
+   "at_radius": 1.8
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_4-5_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 11008.0,
+   "at_depth": 12.6,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_4-3_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 407.3,
+   "at_depth": 3.6,
+   "at_radius": 29.2
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "IMU_SUPPORT_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 2449.2,
+   "at_depth": 46.3,
+   "at_radius": 33.5
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "SHELL-1-SOLID1_IMU_1",
+   "asm": "000_HIP_ASM / IMU_HI12XX-XXX-000_3D_MOLEX_ASM_ASM / HI12-000-3D_IMU_ASM_1_ASM",
+   "vol_mm3": 326.4,
+   "at_depth": 52.0,
+   "at_radius": 38.1
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "YAODAI_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 105.9,
+   "at_depth": 32.8,
+   "at_radius": 50.5
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "KUANQIAN_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 5611.4,
+   "at_depth": 36.4,
+   "at_radius": 21.1
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "KUANHOU_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 4340.4,
+   "at_depth": 36.6,
+   "at_radius": 26.4
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_5-1_1",
+   "asm": "000_HIP_ASM",
+   "vol_mm3": 1508.1,
+   "at_depth": 40.8,
+   "at_radius": 45.0
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_3R_1-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "vol_mm3": 3068.8,
+   "at_depth": 14.9,
+   "at_radius": 19.0
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_R0001_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "vol_mm3": 6886.5,
+   "at_depth": 13.3,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 1,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0002_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 105.4,
+   "at_depth": 15.9,
+   "at_radius": 47.1
+  },
+  {
+   "joint": 2,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "BATTERY_HOUSING1",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / BATTERY_ASM / 000-DIANCHIBAO_ASM_ASM_1_ASM / 000-DIANCHIBAO_ASM_1_ASM_1_ASM / BATTERY_HOUSING_ASM",
+   "vol_mm3": 6019.6,
+   "at_depth": 49.9,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 2,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "A003",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 311.0,
+   "at_depth": 47.2,
+   "at_radius": 1.3
+  },
+  {
+   "joint": 3,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_3L_1-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 24.8
+  },
+  {
+   "joint": 3,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_L0001_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_1_ASM_1_ASM",
+   "vol_mm3": 533.9,
+   "at_depth": 51.5,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 4,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_3L_2-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 1073.5,
+   "at_depth": 51.6,
+   "at_radius": 15.4
+  },
+  {
+   "joint": 4,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_L0003_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 59.7,
+   "at_depth": 27.7,
+   "at_radius": 6.7
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_3L_3-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "vol_mm3": null,
+   "at_depth": null,
+   "at_radius": null,
+   "note": "boolean timeout - check in CAD"
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0004_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "vol_mm3": 6232.0,
+   "at_depth": 21.2,
+   "at_radius": 23.7
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0005_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "vol_mm3": 8235.5,
+   "at_depth": 20.8,
+   "at_radius": 14.8
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0006_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "vol_mm3": 5356.8,
+   "at_depth": 45.8,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_M3X60001_21_1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_3L_ASM_1_ASM / H850A1_3L_3_ASM_1_ASM",
+   "vol_mm3": 9.7,
+   "at_depth": 44.5,
+   "at_radius": 51.1
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_2L-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 4233.5,
+   "at_depth": 22.2,
+   "at_radius": 19.3
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_0001_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 903.2,
+   "at_depth": 37.0,
+   "at_radius": 35.5
+  },
+  {
+   "joint": 5,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_0002_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 186.3,
+   "at_depth": 34.6,
+   "at_radius": 47.2
+  },
+  {
+   "joint": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2L-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 25.2
+  },
+  {
+   "joint": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2L-2_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 13.1,
+   "at_depth": 0.0,
+   "at_radius": 0.2
+  },
+  {
+   "joint": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0001_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 825.4,
+   "at_depth": 51.8,
+   "at_radius": 14.4
+  },
+  {
+   "joint": 6,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0003_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 1464.8,
+   "at_depth": 51.5,
+   "at_radius": 14.2
+  },
+  {
+   "joint": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2L-1_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 45.8
+  },
+  {
+   "joint": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2L-2_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 13.1,
+   "at_depth": 0.0,
+   "at_radius": 60.0
+  },
+  {
+   "joint": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0001_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 825.4,
+   "at_depth": 51.8,
+   "at_radius": 61.7
+  },
+  {
+   "joint": 7,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0003_1",
+   "asm": "000_LEFT_LEG_ASM / 00_H850A1_2L_ASM_1_ASM",
+   "vol_mm3": 1464.8,
+   "at_depth": 51.5,
+   "at_radius": 61.7
+  },
+  {
+   "joint": 8,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_3R_1-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 24.8
+  },
+  {
+   "joint": 8,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_R0001_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_1_ASM_1_ASM",
+   "vol_mm3": 555.4,
+   "at_depth": 51.2,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 9,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_3L_2-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 1073.5,
+   "at_depth": 51.6,
+   "at_radius": 15.4
+  },
+  {
+   "joint": 9,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_L0003_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3L_2_ASM_1_ASM",
+   "vol_mm3": 59.7,
+   "at_depth": 27.7,
+   "at_radius": 6.7
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_3R_3-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "vol_mm3": null,
+   "at_depth": null,
+   "at_radius": null,
+   "note": "boolean timeout - check in CAD"
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0005_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "vol_mm3": 8424.0,
+   "at_depth": 22.2,
+   "at_radius": 15.4
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_L0004_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "vol_mm3": 6143.0,
+   "at_depth": 21.2,
+   "at_radius": 23.6
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_R0002_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_3R_ASM_1_ASM / H850A1_3R_3_ASM_1_ASM",
+   "vol_mm3": 5298.8,
+   "at_depth": 45.8,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "H850A1_2R-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 5346.3,
+   "at_depth": 21.0,
+   "at_radius": 15.0
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_0005_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 679.1,
+   "at_depth": 38.0,
+   "at_radius": 34.9
+  },
+  {
+   "joint": 10,
+   "cls": "55NM",
+   "model": "RS03",
+   "part": "_0006_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 719.6,
+   "at_depth": 22.8,
+   "at_radius": 47.1
+  },
+  {
+   "joint": 11,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2R-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 25.2
+  },
+  {
+   "joint": 11,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0005_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 827.3,
+   "at_depth": 51.8,
+   "at_radius": 14.3
+  },
+  {
+   "joint": 11,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0007_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 1461.5,
+   "at_depth": 51.5,
+   "at_radius": 14.2
+  },
+  {
+   "joint": 12,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "H850A1_2R-1_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 6.3,
+   "at_depth": 1.6,
+   "at_radius": 79.8
+  },
+  {
+   "joint": 12,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0005_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 827.3,
+   "at_depth": 51.8,
+   "at_radius": 61.7
+  },
+  {
+   "joint": 12,
+   "cls": "25NM",
+   "model": "RS00",
+   "part": "_0007_1",
+   "asm": "000_RIGHT_LEG_ASM / 00_H850A1_2R_ASM_1_ASM",
+   "vol_mm3": 1461.5,
+   "at_depth": 51.5,
+   "at_radius": 61.7
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "A002",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 439.6,
+   "at_depth": 20.5,
+   "at_radius": 21.6
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "BACK",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 33.1,
+   "at_depth": 5.6,
+   "at_radius": 22.5
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "A001_1",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 210.9,
+   "at_depth": 13.5,
+   "at_radius": 0.7
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "_L0007_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "vol_mm3": 1537.1,
+   "at_depth": 9.1,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 13,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "vol_mm3": 82.4,
+   "at_depth": -1.5,
+   "at_radius": 0.6
+  },
+  {
+   "joint": 14,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "vol_mm3": 29.3,
+   "at_depth": 18.6,
+   "at_radius": 22.8
+  },
+  {
+   "joint": 14,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "SHOULDER_ROLL_COVER_L_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_1_ASM_1_ASM",
+   "vol_mm3": 268.5,
+   "at_depth": 22.2,
+   "at_radius": 11.0
+  },
+  {
+   "joint": 14,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "vol_mm3": 88.5,
+   "at_depth": -0.9,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "vol_mm3": 517.0,
+   "at_depth": 43.7,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-3_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "vol_mm3": 45.8,
+   "at_depth": 3.7,
+   "at_radius": 21.1
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPER_ARM_FRONT_COVER_L_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "vol_mm3": 102.0,
+   "at_depth": 11.3,
+   "at_radius": 21.4
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPER_ARM_BACK_COVER_L_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_2_ASM_1_ASM",
+   "vol_mm3": 214.7,
+   "at_depth": 24.8,
+   "at_radius": 11.5
+  },
+  {
+   "joint": 15,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_3-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "vol_mm3": 100.9,
+   "at_depth": -1.5,
+   "at_radius": 1.8
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_3-1_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "vol_mm3": 1262.9,
+   "at_depth": 13.3,
+   "at_radius": 6.0
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-2_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "vol_mm3": 243.9,
+   "at_depth": 43.7,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPERARMYAW_FRONTCOVER_L_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "vol_mm3": 110.2,
+   "at_depth": 22.7,
+   "at_radius": 14.7
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPERARMYAW_BACKCOVER_L_1",
+   "asm": "000_LEFT_ARM_ASM / H850A1_6L_3_ASM_1_ASM",
+   "vol_mm3": 219.4,
+   "at_depth": 22.7,
+   "at_radius": 14.7
+  },
+  {
+   "joint": 16,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "FOREARM_OUTSIDE_L_1",
+   "asm": "000_LEFT_ARM_ASM / 000_ASM_1-2109963_ASM",
+   "vol_mm3": 198.8,
+   "at_depth": -1.4,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "A002",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 440.0,
+   "at_depth": 20.5,
+   "at_radius": 21.5
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "A001-00_1",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 210.9,
+   "at_depth": 13.5,
+   "at_radius": 0.7
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "BACK",
+   "asm": "000_BODY_HEAD_ASM / BODY_ASM / FRAME_ASM",
+   "vol_mm3": 33.3,
+   "at_depth": 5.6,
+   "at_radius": 22.5
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "_R0003_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "vol_mm3": 1540.2,
+   "at_depth": 9.1,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 17,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-10_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "vol_mm3": 28.2,
+   "at_depth": -1.5,
+   "at_radius": 0.7
+  },
+  {
+   "joint": 18,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-10_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "vol_mm3": 35.0,
+   "at_depth": 18.5,
+   "at_radius": 22.8
+  },
+  {
+   "joint": 18,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "SHOULDER_ROLL_COVER_R_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_1_ASM_1_ASM",
+   "vol_mm3": 266.0,
+   "at_depth": 22.2,
+   "at_radius": 11.0
+  },
+  {
+   "joint": 18,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-1_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "vol_mm3": 138.0,
+   "at_depth": -0.9,
+   "at_radius": 0.1
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-1_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "vol_mm3": 517.0,
+   "at_depth": 43.7,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_2-3_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "vol_mm3": 45.8,
+   "at_depth": 3.7,
+   "at_radius": 21.1
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPER_ARM_FRONT_COVER_R_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "vol_mm3": 102.0,
+   "at_depth": 11.2,
+   "at_radius": 21.4
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPER_ARM_BACK_COVER_R_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_2_ASM_1_ASM",
+   "vol_mm3": 214.7,
+   "at_depth": 24.8,
+   "at_radius": 11.5
+  },
+  {
+   "joint": 19,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_3-1_12",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "vol_mm3": 46.7,
+   "at_depth": -1.5,
+   "at_radius": 3.6
+  },
+  {
+   "joint": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_3-1_12",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "vol_mm3": 1262.8,
+   "at_depth": 13.3,
+   "at_radius": 6.0
+  },
+  {
+   "joint": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "H850A1_6L_1-2_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "vol_mm3": 243.8,
+   "at_depth": 43.7,
+   "at_radius": 0.0
+  },
+  {
+   "joint": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPERARMYAW_FRONTCOVER_L_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "vol_mm3": 110.2,
+   "at_depth": 22.8,
+   "at_radius": 14.7
+  },
+  {
+   "joint": 20,
+   "cls": "10NM",
+   "model": "RS05",
+   "part": "UPPERARMYAW_BACKCOVER_L_1",
+   "asm": "000_RIGHT_ARM_ASM / H850A1_6R_31_ASM",
+   "vol_mm3": 218.9,
+   "at_depth": 22.5,
+   "at_radius": 14.7
+  }
+ ],
+ "removed_screws": 64
+}
