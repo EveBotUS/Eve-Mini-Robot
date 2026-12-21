@@ -1,0 +1,11 @@
+bus,nodes,loop_Hz,load_%_CANFD_1M/5M,load_%_CAN2.0_1M
+CAN1,4,500,28.9,54.0
+CAN1,4,1000,57.8,108.0
+CAN2,4,500,28.9,54.0
+CAN2,4,1000,57.8,108.0
+CAN3,7,500,50.5,94.5
+CAN3,7,1000,101.1,189.0
+CAN4,6,500,43.5,81.3
+CAN4,6,1000,86.8,162.3
+
+"assumes 1 command + 1 feedback frame per actuator per cycle, 29-bit ID, 8-byte payload, ~72 us per CAN-FD frame; power board polled at 10 Hz. Keep sustained load < 70%."

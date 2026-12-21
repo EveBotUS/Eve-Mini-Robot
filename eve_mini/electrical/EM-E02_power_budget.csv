@@ -1,0 +1,21 @@
+load,qty,rail,standby_W_each,walking_avg_W_each,peak_W_each,standby_W_total,walking_W_total,peak_W_total(non-coincident)
+RS00-CANFD arm actuator,8,48 V motor (CAN1/2 branches),0.9,4,120,7.2,32,960
+"RS10P-CANFD actuator (hip R/Y, ankle, waist)",9,48 V motor (CAN3/4 branches),0.9,12,300,8.1,108,2700
+"RS03-CANFD actuator (hip P, knee)",4,48 V motor (CAN3/4 branches),0.9,30,650,3.6,120,2600
+RK3588 SoM + carrier I/O,1,12 V → 4 V/5 V (main board),4,12,22,4,12,22
+"HPM5E31 MCU, IMU, CAN, RS-485",1,12 V → 5 V/3V3,1.0,1.5,2.5,1.0,1.5,2.5
+Orbbec Gemini 335L,1,5 V USB (from SoM carrier),0,2.5,3.5,0,2.5,3.5
+"3.5"" LCD + backlight",1,5 V / 3V3,0.3,0.8,1.2,0.3,0.8,1.2
+Audio codec + 3 W PA + speaker,1,5 V,0.1,0.5,3.5,0.1,0.5,3.5
+Wi-Fi 6 / BT module,1,3V3,0.2,1.2,2.5,0.2,1.2,2.5
+Feetech STS3215 gripper servo,2,12 V (power board aux),0.2,2,30,0.4,4,60
+Fan,1,5 V,0,0.5,1.0,0,0.5,1.0
+Power board + discharge module quiescent,1,48 V,1.0,1.0,1.0,1.0,1.0,1.0
+Optional Jetson Orin NX 16GB (not fitted in base SKU),0,12–19 V,0,15,25,0,0,0
+
+TOTAL,,,,,,25.9,284.0,6357.2
+"Battery usable energy (Wh, 90% DoD)",174.6
+Runtime standing/idle (h),6.74
+Runtime continuous walking (min),37.0
+Peak bus current if 30% of peak coincident (A @ 43.2 V),44.1
+NOTE,Per-joint averages are engineering estimates for a 12–14 kg humanoid walking at 0.5 m/s. Validate with OpenBridge-Simulation-Hub torque/velocity logs.

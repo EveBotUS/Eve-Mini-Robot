@@ -1,0 +1,23 @@
+bus,can_id,joint,model,sku
+CAN1,0x11,left_shoulder_pitch,RS00,RS00-CANFD
+CAN1,0x12,left_shoulder_roll,RS00,RS00-CANFD
+CAN1,0x13,left_shoulder_yaw,RS00,RS00-CANFD
+CAN1,0x14,left_elbow_pitch,RS00,RS00-CANFD
+CAN2,0x21,right_shoulder_pitch,RS00,RS00-CANFD
+CAN2,0x22,right_shoulder_roll,RS00,RS00-CANFD
+CAN2,0x23,right_shoulder_yaw,RS00,RS00-CANFD
+CAN2,0x24,right_elbow_pitch,RS00,RS00-CANFD
+CAN3,0x31,left_hip_pitch,RS03,RS03-CANFD
+CAN3,0x32,left_hip_roll,RS10P,RS10P-CANFD
+CAN3,0x33,left_hip_yaw,RS10P,RS10P-CANFD
+CAN3,0x34,left_knee_pitch,RS03,RS03-CANFD
+CAN3,0x35,left_ankle_pitch,RS10P,RS10P-CANFD
+CAN3,0x36,left_ankle_roll,RS10P,RS10P-CANFD
+CAN4,0x41,right_hip_pitch,RS03,RS03-CANFD
+CAN4,0x42,right_hip_roll,RS10P,RS10P-CANFD
+CAN4,0x43,right_hip_yaw,RS10P,RS10P-CANFD
+CAN4,0x44,right_knee_pitch,RS03,RS03-CANFD
+CAN4,0x45,right_ankle_pitch,RS10P,RS10P-CANFD
+CAN4,0x46,right_ankle_roll,RS10P,RS10P-CANFD
+CAN3,0x37,waist_yaw,RS10P,RS10P-CANFD
+CAN4,0x7F,power_board,POWERBOARD,RobStride POWERBOARD V1.3

@@ -1,0 +1,18 @@
+id,function,connectors,wire,length_m,qty
+W01,Battery → main switch,XT60 (AMASS XT60H-M/F),12 AWG silicone 2C,0.25,1
+W02,Main switch/fuse → power board IN,XT60 / ring M4,12 AWG silicone 2C,0.2,1
+W03,Power board BR1 → left-arm chain head,XT30(2+2)PB-M / XT30(2+2)-F,18 AWG 2C + 26 AWG TP 120 Ω,0.45,1
+W04,Power board BR2 → right-arm chain head,XT30(2+2),18 AWG 2C + 26 AWG TP 120 Ω,0.45,1
+W05,Power board BR3 → left leg chain + waist,XT30(2+2) (RS10P) / XT30(2+2) (RS03),14 AWG 2C trunk + 26 AWG TP,0.6,1
+W06,Power board BR4 → right leg chain,XT30(2+2),14 AWG 2C trunk + 26 AWG TP,0.6,1
+W07,Actuator-to-actuator jumpers (arm),XT30(2+2) M/F,18 AWG + 26 AWG TP,0.15,6
+W08,Actuator-to-actuator jumpers (leg),XT30(2+2) M/F,16 AWG + 26 AWG TP,0.18,10
+W09,CAN trunk MCU → power-board side (4 buses),JST-GH 4P / Molex Micro-Fit,26 AWG TP shielded,0.35,4
+W10,Battery BMS RS-485 + PLUG_DET → main board,JST-GH 4P,26 AWG TP + 1,0.3,1
+W11,E-stop ch2 monitor → main board,JST-GH 2P,24 AWG 2C,0.3,1
+W12,Power board 12 V aux → main board / grippers,XT30 / Micro-Fit 2P,18 AWG 2C,0.4,1
+W13,"Gripper servo bus (STS3215 ×2, 12 V + UART)",Feetech 3P (Molex 5264),22 AWG 3C,0.55,2
+W14,Gemini 335L USB3,USB-C locking (screw) cable,USB 3.2 Gen1 cable,0.25,1
+W15,LCD MIPI-DSI,FPC 0.5 mm 30P,FPC,0.12,1
+W16,Speaker / mics,JST-SH,28 AWG,0.25,3
+W17,Discharge module ↔ bus + resistor,XT30 / ring,14 AWG silicone,0.2,2
