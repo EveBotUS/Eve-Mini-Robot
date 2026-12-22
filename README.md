@@ -45,6 +45,14 @@ Eve-Mini-Robot/
 │   ├── 2.2-electrical-topology.png
 │   ├── 4.1-structure.png        body structure diagram
 │   └── 4.1-joints.png           joint index / motor layout
+├── eve_mini/                    COTS adaptations
+│   ├── actuators/               COTS actuators
+│   ├── bom/                     Bill of Materials
+│   ├── electrical/              electrical schematics
+│   ├── tools/                   python tools
+│   └── mechanical/              mechanical drawings
+│       ├── adapters/            actuator adapters
+│       └── reports              COTS reports
 ├── mechanical/
 │   └── 20261012/                hardware snapshot 2026-10-12
 │       ├── VERSION
@@ -216,9 +224,9 @@ Each public release is recorded in [CHANGELOG.md](CHANGELOG.md) and tagged.
 
 ## Contributions
 
+[Zeroth Bridge](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub)
 Hardware boundary for **Zeroth Bridge** (小桥): drawings, electrical topology, enclosure / interface notes, and printable parts.
 
-[Zeroth Bridge](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub)
 
 ## License
 
