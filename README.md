@@ -1,8 +1,8 @@
-# Robot Hub
+# Eve Mini Robot
 
-Hardware boundary for **Zeroth Bridge** (小桥): drawings, electrical topology, enclosure / interface notes, and printable parts.
+Hardware boundary for **Eve Mini Robot** (夏娃): drawings, electrical topology, enclosure / interface notes, and printable parts.
 
-OpenBridge is the open-source ecosystem. Zeroth Bridge is the robot.
+OpenBridge is the open-source ecosystem. Eve Mini Robot is the commercial robot from Eve Inc.
 
 | Resource | Repository |
 | --- | --- |
@@ -12,9 +12,9 @@ OpenBridge is the open-source ecosystem. Zeroth Bridge is the robot.
 
 Document version: V1.2.1  
 Hardware snapshot: **2026-10-12** (`mechanical/20261012/`)  
-Applicable model: 小桥 / Zeroth Bridge  
+Applicable model: 夏娃 / Eve Mini Robot  
 Units: SI (cm, kg, N·m)  
-License: [GNU General Public License v3.0](LICENSE) — 元点机器人 / OpenBridge
+License: [GNU General Public License v3.0](LICENSE) — 夏娃机器人 / Eve Inc.
 
 ---
 
@@ -37,7 +37,7 @@ License: [GNU General Public License v3.0](LICENSE) — 元点机器人 / OpenBr
 ## Repository layout
 
 ```
-OpenBridge-Robot-Hub/
+Eve-Mini-Robot/
 ├── README.md
 ├── CHANGELOG.md
 ├── LICENSE
@@ -55,7 +55,7 @@ OpenBridge-Robot-Hub/
 └── assembly/                    assembly and fastener notes
 ```
 
-This snapshot is native CAD (`.prt` / `.asm`). Files over 100 MB (the full-body STEP) are on [Releases](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub/releases).
+This snapshot is native CAD (`.prt` / `.asm`). Files over 100 MB (the full-body STEP) are on [Releases](https://github.com/EveBotUS/Eve-Mini-Robot/releases).
 | Path | Status | What belongs here |
 | --- | --- | --- |
 | `mechanical/20261012/` | Published | Native CAD source for snapshot 2026-10-12 (replaces 2026-09-02) |
@@ -77,7 +77,7 @@ Coming soon. Expected update in a later snapshot.
 
 ## Parts snapshot 2026-10-12
 
-Browse [`mechanical/20261012/`](mechanical/20261012/). Full-body STEP (`mini_3_0.stp`, about 160 MB): [Releases / hardware-2026.10.12](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub/releases/tag/hardware-2026.10.12).
+Browse [`mechanical/20261012/`](mechanical/20261012/). Full-body STEP (`mini_3_0.stp`, about 160 MB): [Releases / hardware-2026.10.12](https://github.com/EveBotUS/Eve-Mini-Robot/releases/tag/hardware-2026.10.12).
 
 | Kind | Count | Notes |
 | --- | ---: | --- |
@@ -89,12 +89,12 @@ Browse [`mechanical/20261012/`](mechanical/20261012/). Full-body STEP (`mini_3_0
 
 ## Mechanical structure
 
-Zeroth Bridge is a compact humanoid with a slender body. Key dimensions and mass follow the [specification table](#specifications) (85 cm / about 10 kg). The chest shell is soft TPU.
+Eve Mini Robot is a compact humanoid with a slender body. Key dimensions and mass follow the [specification table](#specifications) (85 cm / about 10 kg). The chest shell is soft TPU.
 
 **Body structure diagram**
 
 <p align="center">
-  <img src="images/4.1-structure.png" alt="Zeroth Bridge body structure" width="640" />
+  <img src="images/4.1-structure.png" alt="Eve Mini Robot body structure" width="640" />
 </p>
 
 Callouts on the cutaway:
@@ -175,7 +175,7 @@ Orange tags **1–21** index joints: **1–4 right arm, 5–10 right leg, 11–1
 Original file: [`electrical/electrical-topology.pdf`](electrical/electrical-topology.pdf). 
 
 <p align="center">
-  <img src="images/2.2-electrical-topology.png" alt="Zeroth Bridge electrical topology" width="520" />
+  <img src="images/2.2-electrical-topology.png" alt="Eve Mini Robot electrical topology" width="520" />
 </p>
 
 Two compute domains share the body:
@@ -189,7 +189,7 @@ MCU and SoC exchange data over dual **RGMII** links. Battery power goes through 
 
 ## Assembly
 
-Full-body STEP assembly (snapshot 2026-10-12): [`mini_3_0.stp`](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub/releases/download/hardware-2026.10.12/mini_3_0.stp) on [Releases](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub/releases/tag/hardware-2026.10.12). Native CAD (`.prt` / `.asm`) is in [`mechanical/20261012/`](mechanical/20261012/).
+Full-body STEP assembly (snapshot 2026-10-12): [`mini_3_0.stp`](https://github.com/EveBotUS/Eve-Mini-Robot/releases/download/hardware-2026.10.12/mini_3_0.stp) on [Releases](https://github.com/EveBotUS/Eve-Mini-Robot/releases/tag/hardware-2026.10.12). Native CAD (`.prt` / `.asm`) is in [`mechanical/20261012/`](mechanical/20261012/).
 
 Assembly sequence and fasteners are not in this revision.
 
@@ -208,12 +208,18 @@ If you build or modify a complete robot yourself, assess close-to-people use and
 
 ## Issues and pull requests
 
-Use [GitHub Issues](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub/issues) for defects, missing files, and doc gaps. Pull requests should stay scoped (one drawing set, one electrical note, or one README fix). Do not commit secrets or files over 100 MB; attach those to Releases.
+Use [GitHub Issues](https://github.com/EveBotUS/Eve-Mini-Robot/issues) for defects, missing files, and doc gaps. Pull requests should stay scoped (one drawing set, one electrical note, or one README fix). Do not commit secrets or files over 100 MB; attach those to Releases.
 
 Each public release is recorded in [CHANGELOG.md](CHANGELOG.md) and tagged.
 
 ---
 
+## Contributions
+
+Hardware boundary for **Zeroth Bridge** (小桥): drawings, electrical topology, enclosure / interface notes, and printable parts.
+
+[Zeroth Bridge](https://github.com/Zeroth-OpenBridge/OpenBridge-Robot-Hub)
+
 ## License
 
-[GNU General Public License v3.0](LICENSE). Copyright 2026 元点机器人 / OpenBridge.
+[GNU General Public License v3.0](LICENSE). Copyright 2026 夏娃机器人 / Eve Inc.
